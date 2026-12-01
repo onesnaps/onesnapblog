@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="112" viewBox="0 0 520 112" role="img" aria-labelledby="title desc">
+<title id="title">OneSnapBlog</title><desc id="desc">OneSnapBlog pink and black news logo with a snapshot lens icon.</desc>
+<g transform="translate(4 4)">
+  <rect x="3" y="3" width="100" height="100" rx="25" fill="#111111"/>
+  <path d="M25 34h56a7 7 0 0 1 7 7v38a7 7 0 0 1-7 7H25a7 7 0 0 1-7-7V41a7 7 0 0 1 7-7Z" fill="none" stroke="#EC4899" stroke-width="6"/>
+  <circle cx="53" cy="60" r="17" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <circle cx="53" cy="60" r="7" fill="#EC4899"/>
+  <path d="M31 26h15" stroke="#EC4899" stroke-width="6" stroke-linecap="round"/>
+  <path d="M74 26h10" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</g>
+<text x="124" y="69" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="900" letter-spacing="-2" fill="#111111">OneSnap</text>
+<text x="344" y="69" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="900" letter-spacing="-2" fill="#EC4899">Blog</text>
+<text x="127" y="94" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="3.2" fill="#555555">THE STORIES MAKING HEADLINES</text>
+</svg>
